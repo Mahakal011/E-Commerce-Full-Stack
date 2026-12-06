@@ -1,0 +1,134 @@
+/* Navbar Customizations */
+.navbar-custom {
+  background-color: #007bff; /* Adjust navbar color */
+  padding: 10px 20px; /* Reduce navbar height */
+  display: flex;
+  justify-content: space-between; /* Space between logo and right elements */
+  align-items: center; /* Vertically align items */
+}
+
+/* Navbar Logo */
+.navbar-logo h2 {
+  color: white;
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: bold; /* Add emphasis to logo text */
+}
+
+/* Search Form */
+.search-form {
+  flex-grow: 1;
+  max-width: 500px; /* Limit search bar width */
+  margin: 0 20px; /* Space around search form */
+  display: flex; /* Align search input and button inline */
+  align-items: center;
+}
+
+.search-input {
+  height: 35px;
+  font-size: 14px;
+  padding: 5px 10px;
+  flex-grow: 1; /* Allow input to expand */
+  border: 1px solid #ccc; /* Add a border for better visibility */
+  border-radius: 5px 0 0 5px; /* Rounded corners for left side */
+}
+
+.search-button {
+  height: 35px;
+  background-color: green; /* Button color */
+  color: white;
+  border: none;
+  border-radius: 0 5px 5px 0; /* Rounded corners for right side */
+  padding: 0 15px; /* Adjust padding */
+  cursor: pointer;
+  transition: all 0.3s ease; /* Add a hover effect */
+}
+
+.search-button:hover {
+  background-color: darkgreen;
+  transform: scale(1.05); /* Slight zoom on hover */
+}
+
+/* Logout Button */
+.logout-button {
+  height: 35px;
+  background-color: orange; /* Logout button color */
+  color: white;
+  border: none;
+  padding: 0 15px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.logout-button:hover {
+  background-color: darkorange;
+}
+
+/* Cart Button */
+.cart-button {
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 50%; /* Circular button */
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cart-button:hover {
+  background-color: #0056b3;
+  transform: scale(1.1); /* Slight zoom effect */
+}
+
+.material-symbols-outlined {
+  font-size: 24px; /* Cart icon size */
+}
+
+/* Badge Alignment */
+.badge {
+  font-size: 12px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translate(50%, -50%);
+  background-color: red;
+  color: white;
+  border-radius: 50%;
+  padding: 3px 6px;
+}
+
+/* Profile Menu Alignment */
+#profileDropdown {
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white; /* Optional background for dropdown */
+  border: 1px solid #ccc; /* Optional border */
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 0 10px;
+  transition: background-color 0.3s ease;
+}
+
+#profileDropdown:hover {
+  background-color: #f1f1f1; /* Light gray hover effect */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .search-form {
+      max-width: 100%; /* Make the search bar full width on smaller screens */
+      margin: 10px 0;
+  }
+
+  .navbar-custom {
+      flex-wrap: wrap; /* Allow items to wrap */
+  }
+}

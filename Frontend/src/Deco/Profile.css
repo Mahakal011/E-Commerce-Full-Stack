@@ -1,0 +1,149 @@
+/* Center the container */
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1c1c1c, #2a2a2a); /* Gradient background */
+  color: #f5f5f5; /* Off-white text color */
+  padding: 20px;
+}
+
+/* Box Styling */
+.profile-box {
+  background-color: #787676; /* Darker background for contrast */
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 450px; /* Adjusted max width for better responsiveness */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7); /* Enhanced shadow for a modern look */
+  animation: fadeIn 0.5s ease-in-out; /* Subtle fade-in animation */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-box:hover {
+  transform: translateY(-5px); /* Slight hover effect */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.9);
+}
+
+/* Heading Styling */
+.profile-box h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #86b510; /* Highlighted heading color */
+  text-align: center;
+}
+
+/* Button Styles */
+.btn {
+  /* margin-top: 15px; */
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  color: #090808;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  text-transform: uppercase;
+}
+
+/* Edit Button */
+.edit-btn {
+  background-color: #ffffff; /* White background */
+  color: #333333; /* Dark text color for better readability */
+  border: 1px solid #ddd; /* Subtle border for definition */
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.edit-btn:hover {
+  background-color: #86b510; /* Green background on hover */
+  color: #ffffff; /* White text on hover */
+  border-color: #86b510; /* Match border to the hover background */
+  transform: scale(1.05); /* Subtle scaling effect */
+}
+
+
+/* Save Button */
+.save-btn {
+  background-color: #28a745;
+}
+
+.save-btn:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+/* Cancel Button */
+.cancel-btn {
+  background-color: #dc3545;
+}
+
+.cancel-btn:hover {
+  background-color: #b02a37;
+  transform: scale(1.05);
+}
+
+/* Form Styling */
+.profile-form .form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.profile-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #ddd; /* Lighter label color */
+}
+
+.profile-form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #555;
+  border-radius: 5px;
+  font-size: 14px;
+  background-color: #444; /* Darker input background */
+  color: #fff; /* White text */
+  transition: border-color 0.3s ease;
+}
+
+.profile-form input:focus {
+  border-color: #86b510; /* Highlight border on focus */
+  outline: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .profile-box {
+    padding: 20px;
+    max-width: 100%;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 10px 15px;
+  }
+
+  .profile-form label {
+    font-size: 12px;
+  }
+
+  .profile-form input {
+    font-size: 13px;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
